@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our 4 Year Love Story ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  color: #333;
+  text-align: center;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+h1, h2 {
+  color: #fff;
+}
+
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 600px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4b5c;
+  color: white;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+
+<script>
+function showMessage(id) {
+  document.getElementById(id).classList.toggle("hidden");
+}
+</script>
+
+</head>
+
+<body>
+
+<section>
+  <h1>Happy 4 Years My Love ❤️</h1>
+  <div class="card">
+    <p>From strangers to forever… it's been 4 beautiful years with you.</p>
+    <p>Even though miles separate us, my heart has always been with you.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Story 💫</h2>
+  <div class="card">
+    <p>It all started with a simple "Hi"…</p>
+    <p>We didn’t just fall in love, we built something real.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Memories 📸</h2>
+  <div class="card">
+    <p>Add your photos here ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2>Reasons I Love You ❤️</h2>
+  <div class="card">
+    <p>• I love your smile</p>
+    <p>• I love your care</p>
+    <p>• I love everything about you</p>
+  </div>
+</section>
+
+<section>
+  <h2>A Message For You 🎧</h2>
+  <div class="card">
+    <p>No distance can ever change how much I love you.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Open When 💌</h2>
+
+  <button onclick="showMessage('miss')">When you miss me</button>
+  <div id="miss" class="card hidden">
+    I'm always with you ❤️
+  </div>
+
+  <button onclick="showMessage('sad')">When you're sad</button>
+  <div id="sad" class="card hidden">
+    You are strong and loved 💛
+  </div>
+
+</section>
+
+<section>
+  <h2>Our Future 💫</h2>
+  <div class="card">
+    <p>One day… no more distance, just us forever ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2>One Last Thing 💝</h2>
+  <div class="card">
+    <p>I love you more than words can ever explain ❤️</p>
+  </div>
+</section>
+
+</body>
+</html>
